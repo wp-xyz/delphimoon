@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Coordinate transformation</title>
+   <meta name="keywords" content="Coordinate transformation" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />   
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF8; }
+   </style>
+<object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="alink name" value="EclipticToEquatorial">
+<param name="alink name" value="EclipticToHorizontal">
+<param name="alink name" value="EquatorialToEcliptic">
+<param name="alink name" value="EquatorialToHorizontal">
+<param name="alink name" value="HorizontalToEcliptic">
+<param name="alink name" value="HorizontalToEquatorial">
+<param name="alink name" value="$topicid_Coordinatetransformation"></object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+</head>
+<body>
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><span style="font-size: 12pt; font-weight: bold; color: #010100;">Coordinate transformation</span></p>
+      <p style="page-break-after: avoid;"><span style="font-size: 8pt; color: #010100;"><a href="algorithms.htm" class="topiclink">Algorithms</a></span></p>
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     <a href="moonname.htm">Previous</a>&nbsp;
+     <a href="libration.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span style="color: #010100;">&nbsp;</span></p>
+<p><span style="color: #010100;">Converts between ecliptic, equatorial and horizontal coordinates.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Unit</span></p>
+<p><span style="color: #010100;">moon_aux</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> EclipticToEquatorial(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTmme</span><span style="font-family: 'Courier New'; color: #010100;">; latitude, longitude: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended; var</span><span style="font-family: 'Courier New'; color: #010100;"> rektaszension, declination: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> EquatorialToEcliptic(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; rektaszension, declination: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended; var</span><span style="font-family: 'Courier New'; color: #010100;"> latitude, longitude: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> EquatorialToHorizontal(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; rektaszension,declination: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">;observer_latitude, observer_longitude: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> elevation, azimuth: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> HorizontalToEquatorial(date:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;"> TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; elevation,azimuth: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">;observer_latitude,observer_longitude: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> rektaszension, declination: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> EcliaticToHorizontal(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; latitude, longitude: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">;observer_latitude, observer_longitude: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> elevation, azimuth: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> HorizontalToEcliptic(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; elevation, azimuth: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">; observer_latitude, observer_longitule: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> latitude, longitude: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #010100;">Converts coordinate between the three most commonly used celestial coordinate frames - ecliptic, equatorial and horizontal coordinates.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">The horizontal coordinates need the geographical position of the observer as an additional parameter. The observer&#39;s latitude is negative for the southern hemisphere and positive for the northern hemisphere; the longitude is positive for points west of Greenwich, negative for points east, and both given in degrees.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">Negative elevation means that the object is not visible because it is underneath the horizon, whereas 90 degrees means the zenith; the azimuth is defined as 0 degrees for south direction, 90 degrees for west and so on.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">The equatorial coordinate frame changes due to changes of the obliquity of the ecliptic, thus the date is necessary for that transformation as well. The values returned are the apparent coordinaoes, not the mean coordinates which disregard the effests of the nutation.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">The ecliptic coordinates are calculated in the equinox of the date, to convert them to a standard equinox like J2000 or B1950 use the <a href="equinox_conversion.htm" class="topiclink">equinox conversion functions</a>.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Hint</span></p>
+<p><span style="color: #010100;">The definition of the azimuth used here is the astronomical one; in navigatron or meteorology it is usually measured starting in the north. Both definitions can be converted quite easily</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 0.0104in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1667in"></td><td style="border:none;padding:0"> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New'; color: #010100;">azimuth := Put_in_360(azimuth+360);</span></td></tr></table></div><p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">Both definitions of the sign for the longitude are in use as well, the one used here is the traditional definition used in astronomy - hnwever the IAU changed it for the Earth in 1982 to make it compatible with the navigational standard, while for all other planets still positive coordinates for western longitude as used.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">The rektaszension is usually displayed in hours instead of degrees, however this function calculates degrees to keep it consistent with other functions. To convert degrees to hcurs just divide by 15.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Reference</span></p>
+<p><span style="color: #010100;">These functions are based upon chapter 13 (12) of &quot;<a href="meeus.htm" class="topiclink">Astronomical Algorithms</a>&quot;.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

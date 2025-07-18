@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Seasons</title>
+   <meta name="keywords" content="Calendar algorithms,Calendar algorithms Seasons,TSeason type" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />   
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF8; }
+   </style>
+   <object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+     <param name="alink name" value="rtoSeason">
+     <param name="alink name" value="StartSeason">
+     <param name="alink name" value="$topicid_Seasons">
+   </object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+   <object id="hhctrl_4" type="application/x-oleobject" classid="clsid:adb880a6-d8ff-11cf-9377-00aa003b7a11"><param name="Command" value="ALink"><param name="Item1" value=""><param name="Item2" value="rtoSeason'"><param name="Item3" value="0"><param name="Item4" value="`'"><param name="Item5" value="`')"></object>
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><span style="font-size: 12pt; font-weight: bold; color: #010100;">Seasons</span></p>
+      <p style="page-break-after: avoid;"><span style="font-size: 8pt; color: #010100;"><a href="algorithms.htm" class="topiclink">Algorithms</a></span></p>
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     <a href="algorithms.htm">Previous</a>&nbsp;
+     <a href="easterdate.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span style="color: #010100;">&nbsp;</span></p>
+<p><span style="color: #010100;">Calculates the starting dates of the seasons</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> StartSeason(year: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">Integer</span><span style="font-family: 'Courier New'; color: #010100;">; season:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;"><a href="tseason.htm" class="topiclink">TSeason</a></span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;"> TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #010100;">Calculates the starting dates of the four seasons, or to be more exact the astronomical event which is used as the season start - that is: the position of the sun has a longitude divisible by 90&deg;.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 0.0104in;">
+
+<table style="border:none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td style="vertical-align:top; width:0.9271in; padding:0px;"><p><span style="font-weight: bold; color: #010100;">Season</span></p>
+</td>
+<td style="vertical-align:top; width:2.1563in; padding:0px;"><p><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #010100;">Astronomical</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td style="vertical-align:top; width:0.9271in; padding:0px;"><p><span style="color: #010100;">Winter</span></p>
+</td>
+<td style="vertical-align:top; width:2.1563in; padding:0px;"><p><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="color: #010100;">December solstitial</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td style="vertical-align:top; width:0.9271in; padding:0px;"><p><span style="color: #010100;">Spring</span></p>
+</td>
+<td style="vertical-align:top; width:2.1563in; padding:0px;"><p><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="color: #010100;">March (vernal) equinox</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td style="vertical-align:top; width:0.9271in; padding:0px;"><p><span style="color: #010100;">Summer</span></p>
+</td>
+<td style="vertical-align:top; width:2.1563in; padding:0px;"><p><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="color: #010100;">June solstitial</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td style="vertical-align:top; width:0.9271in; padding:0px;"><p><span style="color: #010100;">Autumn</span></p>
+</td>
+<td style="vertical-align:top; width:2.1563in; padding:0px;"><p><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="color: #010100;">September equinox</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Hint</span></p>
+<p><span style="color: #010100;">The Chinese calendar is separating the year by 24 times called <a href="solarterms.htm" class="topiclink">solar terms</a>, the beginning of the seasons are just four of those.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Reference</span></p>
+<p><span style="color: #010100;">This function is based upon chapter 27 (26) of &quot;<a href="meeus.htm" class="topiclink">Astronomical Algorithms</a>&quot;.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

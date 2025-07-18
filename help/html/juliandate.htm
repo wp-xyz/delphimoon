@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>JulianDate</title>
+   <meta name="keywords" content="Calendar algorithms,Calendar algorithms Julian Date" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />   
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF8; }
+   </style>
+<object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="alink name" value="Julian_Date">
+<param name="alink name" value="rtoCalendarfunctions">
+<param name="alink name" value="$topicid_JulianDate"></object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+   <object id="hhctrl_6" type="application/x-oleobject" classid="clsid:adb880a6-d8ff-11cf-9377-00aa003b7a11"><param name="Command" value="ALink"><param name="Item1" value=""><param name="Item2" value="rtoCalendarfunctions'"><param name="Item3" value="0"><param name="Item4" value="`'"><param name="Item5" value="`')"></object>
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><span style="font-size: 12pt; font-weight: bold; color: #010100;">Julian Date</span></p>
+      <p style="page-break-after: avoid;"><span style="font-size: 8pt; color: #010100;"><a href="algorithms.htm" class="topiclink">Algorithms</a></span></p>
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     <a href="tmoon_icon.htm">Previous</a>&nbsp;
+     <a href="moondistance.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span style="color: #010100;">&nbsp;</span></p>
+<p><span style="color: #010100;">Converts a Delphi </span><span style="font-family: 'Courier New'; color: #010100;">TDatetime</span><span style="color: #010100;"> to the <a href="juliandate_.htm" class="topiclink">julian date</a> and back.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> Julian_Date(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;"> extended</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> Delphi_Date(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;"> TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #010100;">The julian date (JD) is a representation for dates often used in astronomy. It is defined as being the number of days elapsed since noon January 1st, 4712 b.c. It has the advantage of being much easier to use in calculations than day, months etc., in fact the Delphi </span><span style="font-family: 'Courier New'; color: #010100;">TDateTime</span><span style="color: #010100;"> is nothing but a julian date with a different date used for the 0 (since Delphi 2 it is December 30th 1899).</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">There is another very similar definition of the julian date, called the modified julian date (MJD). It is defined as</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New'; color: #010100;">MJD = JD - 2400 000.5</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Hint</span></p>
+<p><span style="color: #010100;">Note that Delphi </span><span style="font-family: 'Courier New'; color: #010100;">TDateTime</span><span style="color: #010100;"> should be a julian date variant, however is implemented with several bugs; there are some <a href="corrected_calendar_functions.htm" class="topiclink">corrected functions</a> provided to replace the Delphi ones, or the more flexible direct <a href="gregorian_and_julian_calendar.htm" class="topiclink">calendar algorithms</a></span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Note</span></p>
+<p><span style="color: #010100;">Starting with Delphi 6 the VCL contains the functions </span><span style="font-family: 'Courier New'; color: #010100;">JulianDateToDateTime</span><span style="color: #010100;"> and </span><span style="font-family: 'Courier New'; color: #010100;">DateTimeToJulianDate</span><span style="color: #010100;"> which does the same as these ones.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Reference</span></p>
+<p><span style="color: #010100;">These functions are based upon chapter 7 of &quot;<a href="meeus.htm" class="topiclink">Astronomical Algorithms</a>&quot;.</span></p>
+<p style="page-break-after: avoid;"><a name="concrc6pz" class="hmanchor"></a></p>
+
+</td></tr></table>
+
+</body>
+</html>

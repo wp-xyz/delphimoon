@@ -1,0 +1,317 @@
+<HTML>
+<!--Sitemap 1.0-->
+<OBJECT type="text/site properties">
+</OBJECT>
+<UL>
+	<LI><OBJECT type="text/sitemap">
+		<param name="Name" value="General">
+		</OBJECT>
+	<UL>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Contents">
+			<param name="Local" value="html/contents.htm">
+			</OBJECT>
+			<A HREF="html/contents.htm">Contents</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="History">
+			<param name="Local" value="html/history.htm">
+			</OBJECT>
+			<A HREF="html/history.htm">History</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Contact">
+			<param name="Local" value="html/contact.htm">
+			</OBJECT>
+			<A HREF="html/contents.htm">Contact</A><BR>
+	</UL>
+	<LI><OBJECT type="text/sitemap">
+		<param name="Name" value="Astronomical Algorithms">
+		</OBJECT>
+	<UL>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="AgeOfTheMoon">
+			<param name="Local" value="html/ageofthemoon.htm">
+			</OBJECT>
+			<A HREF="html/ageofthemoon.htm">AgeOfTheMoon</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Aphel">
+			<param name="Local" value="html/aphel.htm">
+			</OBJECT>
+			<A HREF="html/aphel.htm">Aphel</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Apogee">
+			<param name="Local" value="html/apogee.htm">
+			</OBJECT>
+			<A HREF="html/apogee.htm">Apogee</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="CurrentPhase">
+			<param name="Local" value="html/currentphase.htm">
+			</OBJECT>
+			<A HREF="html/currentphase.htm">CurrentPhase</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Eclipse">
+			<param name="Local" value="html/eclipse.htm">
+			</OBJECT>
+			<A HREF="html/eclipse.htm">Eclipse</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Lunation">
+			<param name="Local" value="html/lunation.htm">
+			</OBJECT>
+			<A HREF="html/lunation.htm">Lunation</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="MoonCoordinates">
+			<param name="Local" value="html/mooncoordinates.htm">
+			</OBJECT>
+			<A HREF="html/mooncoordinates.htm">MoonCoordinates</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="MoonDiameter">
+			<param name="Local" value="html/moondiameter.htm">
+			</OBJECT>
+			<A HREF="html/moondiameter.htm">MoonDiameter</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="MoonDistance">
+			<param name="Local" value="html/moondistance.htm">
+			</OBJECT>
+			<A HREF="html/moondistance.htm">MoonDistance</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Moon rise, transit and set">
+			<param name="Local" value="html/moonrise.htm">
+			</OBJECT>
+			<A HREF="html/moonrise.htm">Moon rise, transit and set</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="NearestPhase">
+			<param name="Local" value="html/nearestphase.htm">
+			</OBJECT>
+			<A HREF="html/nearestphase.htm">NearestPhase</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="NextBlueMoon">
+			<param name="Local" value="html/nextbluemoon.htm">
+			</OBJECT>
+			<A HREF="html/nextbluemoon.htm">NextBlueMoon</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="NextPhase">
+			<param name="Local" value="html/nextphase.htm">
+			</OBJECT>
+			<A HREF="html/nextphase.htm">NextPhase</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Perigee">
+			<param name="Local" value="html/perigee.htm">
+			</OBJECT>
+			<A HREF="html/perigee.htm">Perigee</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Perihel">
+			<param name="Local" value="html/perihel.htm">
+			</OBJECT>
+			<A HREF="html/perihel.htm">Perihel</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="PreviousPhase">
+			<param name="Local" value="html/previousphase.htm">
+			</OBJECT>
+			<A HREF="html/previousphase.htm">PreviousPhase</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Seasons">
+			<param name="Local" value="html/seasons.htm">
+			</OBJECT>
+			<A HREF="html/seasons.htm">Seasons</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="StarTime">
+			<param name="Local" value="html/startime.htm">
+			</OBJECT>
+			<A HREF="html/startime.htm">StarTime</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="SunCoordinates">
+			<param name="Local" value="html/suncoordinates.htm">
+			</OBJECT>
+			<A HREF="html/suncoordinates.htm">SunCoordinates</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="SunDiameter">
+			<param name="Local" value="html/sundiameter.htm">
+			</OBJECT>
+			<A HREF="html/sundiameter.htm">SunDiameter</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="SunDistance">
+			<param name="Local" value="html/sundistance.htm">
+			</OBJECT>
+			<A HREF="html/sundistance.htm">SunDistance</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Sun rise, transit and set">
+			<param name="Local" value="html/sunrise.htm">
+			</OBJECT>
+			<A HREF="html/sunrise.htm">Sun rise, transit and set</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Twilight">
+			<param name="Local" value="html/twilight.htm">
+			</OBJECT>
+			<A HREF="html/twilight.htm">Twilight</A><BR>
+	</UL>
+	<LI><OBJECT type="text/sitemap">
+		<param name="Name" value="Calendar Calculations">
+		</OBJECT>
+	<UL>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="ChineseDate">
+			<param name="Local" value="html/chinesedate.htm">
+			</OBJECT>
+			<A HREF="html/chinesedate.htm">ChineseDate</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Corrected calendar functions">
+			<param name="Local" value="html/corrected_calendar_functions.htm">
+			</OBJECT>
+			<A HREF="html/corrected_calendar_functions.htm">Corrected calendar functions</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="EasterDate">
+			<param name="Local" value="html/easterdate.htm">
+			</OBJECT>
+			<A HREF="html/easterdate.htm">EasterDate</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="JewishDate">
+			<param name="Local" value="html/jewishdate.htm">
+			</OBJECT>
+			<A HREF="html/jewishdate.htm">JewishDate</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="JulianDate">
+			<param name="Local" value="html/juliandate.htm">
+			</OBJECT>
+			<A HREF="html/juliandate.htm">JulianDate</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Gregorian and julian calendar">
+			<param name="Local" value="html/gregorian_and_julian_calendar.htm">
+			</OBJECT>
+			<A HREF="html/gregorian_and_julian_calendar.htm">Gregorian and julian calendar</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="PesachDate">
+			<param name="Local" value="html/pesachdate.htm">
+			</OBJECT>
+			<A HREF="html/pesachdate.htm">PesachDate</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="WeekNumber">
+			<param name="Local" value="html/weeknumber.htm">
+			</OBJECT>
+			<A HREF="html/weeknumber.htm">WeekNumber</A><BR>
+	</UL>
+	<LI><OBJECT type="text/sitemap">
+		<param name="Name" value="TMoon component">
+		</OBJECT>
+	<UL>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="TMoon">
+			<param name="Local" value="html/tmoon.htm">
+			</OBJECT>
+			<A HREF="html/tmoon.htm">TMoon</A><BR>
+	</UL>
+	<LI><OBJECT type="text/sitemap">
+		<param name="Name" value="Type reference">
+		</OBJECT>
+	<UL>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="TMoon">
+			</OBJECT>
+		<UL>
+			<LI><OBJECT type="text/sitemap">
+				<param name="Name" value="TLocation">
+				<param name="Local" value="html/tlocation.htm">
+				</OBJECT>
+				<A HREF="html/trotate.htm">TLocation</A><BR>
+			<LI><OBJECT type="text/sitemap">
+				<param name="Name" value="TMoonName">
+				<param name="Local" value="html/tmoonname.htm">
+				</OBJECT>
+				<A HREF="html/tmoonname.htm">TMoonName</A><BR>
+			<LI><OBJECT type="text/sitemap">
+				<param name="Name" value="TMoonPhase">
+				<param name="Local" value="html/tmoonphase.htm">
+				</OBJECT>
+				<A HREF="html/tmoonphase.htm">TMoonPhse</A><BR>
+			<LI><OBJECT type="text/sitemap">
+				<param name="Name" value="TMoonSize">
+				<param name="Local" value="html/tmoonsize.htm">
+				</OBJECT>
+				<A HREF="html/tmoonsize.htm">TMoonSize</A><BR>
+			<LI><OBJECT type="text/sitemap">
+				<param name="Name" value="TMoonStyle">
+				<param name="Local" value="html/tmoonstyle.htm">
+				</OBJECT>
+				<A HREF="html/tmoonstyle.htm">TMoonStyle</A><BR>
+			<LI><OBJECT type="text/sitemap">
+				<param name="Name" value="TRotate">
+				<param name="Local" value="html/trotate.htm">
+				</OBJECT>
+				<A HREF="html/trotate.htm">TRotate</A><BR>
+		</UL>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Exceptions">
+			</OBJECT>
+		<UL>
+			<LI><OBJECT type="text/sitemap">
+				<param name="Name" value="E_NoRiseSet">
+				<param name="Local" value="html/e_noriseset.htm">
+				</OBJECT>
+				<A HREF="html/e_noriseset.htm">E_NoRiseSet</A><BR>
+			<LI><OBJECT type="text/sitemap">
+				<param name="Name" value="E_OutOfAlgorithmRange">
+				<param name="Local" value="html/e_outofalgorithmrange.htm">
+				</OBJECT>
+				<A HREF="html/e_outofalgorithmrange.htm">E_OutOfAlgorithmRange</A><BR>
+		</UL>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="TChineseCycle">
+			<param name="Local" value="html/tchinesecycle.htm">
+			</OBJECT>
+			<A HREF="html/tchinesecycle.htm">TChineseCycle</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="TChineseDate">
+			<param name="Local" value="html/tchinesedate.htm">
+			</OBJECT>
+			<A HREF="html/tchinesedate.htm">TChineseDate</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="TChineseStem">
+			<param name="Local" value="html/tchinesestem.htm">
+			</OBJECT>
+			<A HREF="html/tchinesestem.htm">TChineseStem</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="TChineseZodiac">
+			<param name="Local" value="html/tchinesezodiac.htm">
+			</OBJECT>
+			<A HREF="html/tchinesezodiac.htm">TChineseZodiac</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="TEclipse">
+			<param name="Local" value="html/teclipse.htm">
+			</OBJECT>
+			<A HREF="html/teclipse.htm">TEclipse</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="TMoonPhase">
+			<param name="Local" value="html/tmoonphase.htm">
+			</OBJECT>
+			<A HREF="html/tmoonphase.htm">TMoonPhase</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="TSeason">
+			<param name="Local" value="html/tseason.htm">
+			</OBJECT>
+			<A HREF="html/tseason.htm">TSeason</A><BR>
+	</UL>
+	<LI><OBJECT type="text/sitemap">
+		<param name="Name" value="Book reference">
+		</OBJECT>
+	<UL>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Meeus - Astronomical Algorithms">
+			<param name="Local" value="html/meeus.htm">
+			</OBJECT>
+			<A HREF="html/meeus.htm">Meeus - Astronomical Algorithms</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Steel - Marking Time">
+			<param name="Local" value="html/steel.htm">
+			</OBJECT>
+			<A HREF="html/steel.htm">Steel - Marking Time</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Dershowitz, Reingold - Calendrical Calculations">
+			<param name="Local" value="html/reingold.htm">
+			</OBJECT>
+			<A HREF="html/reingold.htm">Dershowitz, Reingold - Calendrical Calculations</A><BR>
+		<LI><OBJECT type="text/sitemap">
+			<param name="Name" value="Montenbruck, Pfleger - Astronomy on the Personal Computer">
+			<param name="Local" value="html/montenbruck.htm">
+			</OBJECT>
+			<A HREF="html/montenbruck.htm">Montenbruck, Pfleger - Astronomy on the Personal Computer</A><BR>
+	</UL>
+</UL>
+</HTML>

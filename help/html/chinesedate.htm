@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ChineseDate</title>
+   <meta name="keywords" content="Calendar algorithms, Calendar algorithms Chinese Date" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />  
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF8; }
+   </style>
+   <object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+     <param name="alink name" value="ChineseDate">
+     <param name="alink name" value="EncodeDateChinese">
+     <param name="alink name" value="rtoChineseDate">
+     <param name="alink name" value="$topicid_ChineseDate">
+   </object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <object id="hhctrl_28" type="application/x-oleobject" classid="clsid:adb880a6-d8ff-11cf-9377-00aa003b7a11"><param name="Command" value="ALink"><param name="Item1" value=""><param name="Item2" value="rtoChineseDate'"><param name="Item3" value="0"><param name="Item4" value="`'"><param name="Item5" value="`')">
+</object>
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><span style="font-size: 12pt; font-weight: bold; color: #010100;">Chinese Date</span></p>
+      <p style="page-break-after: avoid;">
+        <span style="font-size: 8pt; color: #010100;"><a href="algorithms.htm" class="topiclink">Algorithms</a></span>
+      </p>
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     <a href="jewishdate.htm">Previous</a>&nbsp;
+     <a href="reingold.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span style="color: #010100;">&nbsp;</span></p>
+<p><span style="color: #010100;">Converts a Delphi </span><span style="font-family: 'Courier New'; color: #010100;">TDatetime</span><span style="color: #010100;"> to the chinese date and back.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> ChineseDate(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">):<a href="tchinesedate.htm" class="topiclink">TChineseDate</a>;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> EncodeDateChinese(date: <a href="tchinesedate.htm" class="topiclink">TChineseDate</a>):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #010100;">The Chinese calendar is a lunisolar calendar like the Jewish calendar, however the main difference is that the Chinese calendar uses the astronomical events, and not an approximate algorithm. Another difference is that the Chinese calendar uses the actual new moon, not the visibility of the first crescent as the Jewish or muslim calendar.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">The Chinese date does not have a continuous year count, but instead it is counted in 60 year long cycles. Every year in this cycle belongs to one of 10 heavenly stem and one of the 12 earthly branches, which is the name of zodiac for the given year. So the year in </span><span style="font-family: 'Courier New'; color: #010100;"><a href="tchinesedate.htm" class="topiclink">TChineseDate</a></span><span style="color: #010100;"> is encoded in the cycle number and the year number, and for information it also has the stem and the zodiac of the year. The similar sexagenary cycle for months and days is only rarely used any more, however it is also calculated.</span></p>
+<p><span style="color: #010100;">As the Chinese calendar is lunarsolar it needs to introduce leap years, which contain a leap month. The leap month has the same number as the previous month, it only gets an additional flag to notice it is a leap month. In principle every month can be a leap month, however, around the <a href="perihel_.htm" class="topiclink">perihelion</a> they are very unlikely.</span></p>
+<p><span style="color: #010100;">As the month starts on the day of the new moon (the day in Beijing), the length of the months can be either 29 or 30 days, sometimes with up to 4 long or 3 short months in a row, but usually changing every month.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">The Chinese calendar in its present form was introduced in 1645, but it had existed in similar versions long time before already. As it is based upon the astronomical events all the calculations here are correct as long as the basic astronomical algorithms aren&#39;t too much wrong, so using this calculation too far into the future will return meaningless results.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">The </span><span style="font-family: 'Courier New'; color: #010100;">EncodeDateChinese</span><span style="color: #010100;"> function will raise an exception in case of an invalid date given - e.g. a leap month which is none, or a 30th on a month which only has 29 days. Note that it only uses the fields cycle, year, month, day and leap of the record, the other fields are not checked for the conversion.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Reference</span></p>
+<p><span style="color: #010100;">These functions are based in part upon the book <a href="reingold.htm" class="topiclink">Calendrical Calculations</a>.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

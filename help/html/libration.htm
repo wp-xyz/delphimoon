@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Libration</title>
+   <meta name="keywords" content="Moon algorithms,Moon algorithms Libration" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />
+   
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF8; }
+   </style>
+<object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="alink name" value="OpticalLibration">
+<param name="alink name" value="PhysicalLibration">
+<param name="alink name" value="$topicid_Libration"></object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><span style="font-size: 12pt; font-weight: bold; color: #010100;">Libration</span></p>
+<p style="page-break-after: avoid;"><span style="font-size: 8pt; color: #010100;"><a href="algorithms.htm" class="topiclink">Algorithms</a></span></p>
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     <a href="coordinate_transformation.htm">Previous</a>&nbsp;
+     <a href="bright_limb_angle.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<hr style="height:2px; color:#ff0000; border-width:0px; background-color:#ff0000;"><p class="p_Normal"><span style="color: #010100;">&nbsp;</span></p>
+<p><span style="color: #010100;">Calculates the ephemerides for physical observation of the moon</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> OpticalLibration(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> latitude,longitude:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> PhysicalLibration(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> latitude,longitude:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #010100;">The moon always shows the same side to the earth, however, the excentricity of the moon&#39;s orbit and the inclination of the moon equator to the ecliptic cause the actually visible part of the moon surface to be in fact 59% instead of just 50%, an effect called </span><span style="font-style: italic; color: #010100;">libration</span><span style="color: #010100;">. This can be put into numbers by the selenographic coordinates at which the earth is in zenith, the so-called CoLongitude and CoLatitude. The main effect of the libration is because of the orbit, and is called the Optical Libration. The actual rotation of the moon changes slightly from the mean rotation, this also affects the libration, however, it is much smaller than the optical libration and always smaller than 0.04&deg;. The Physical Libration, thus, is the addition of both effects.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Reference</span></p>
+<p><span style="color: #010100;">These functions are based upon chapter 53 (51) of &quot;<a href="meeus.htm" class="topiclink">Astronomical Algorithms</a>&quot;.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

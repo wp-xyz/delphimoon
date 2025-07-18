@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Corrected calendar functions</title>
+   <meta name="keywords" content="Corrected calendar functions" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />
+   
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF9; }
+   </style>
+<object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="alink name" value="DecodedateCorrect">
+<param name="alink name" value="DecodeTimeCorrect">
+<param name="alink name" value="EncodeDateCorrect">
+<param name="alink name" value="FalsifyTDateTime">
+<param name="alink name" value="IsLeapYearCorrect">
+<param name="alink name" value="rtoCalendarfunctions">
+<param name="alink name" value="$topicid_Correctedcalendarfunctions"></object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+<object id="hhctrl_23" type="application/x-oleobject" classid="clsid:adb880a6-d8ff-11cf-9377-00aa003b7a11"><param name="Command" value="ALink"><param name="Item1" value=""><param name="Item2" value="rtoCalendarfunctions'"><param name="Item3" value="0"><param name="Item4" value="`'"><param name="Item5" value="`')"></object>
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><span style="font-size: 12pt; font-weight: bold; color: #010100;">Corrected Delphi calendar functions</span></p>
+      <p style="page-break-after: avoid;">
+        <span style="font-size: 8pt; color: #010100;"><a href="algorithms.htm" class="topiclink">Algorithms</a></span>
+      </p>
+
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     <a href="tmoon_moonstyle.htm">Previous</a>&nbsp;
+     <a href="aphel.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span style="color: #010100;">&nbsp;</span></p>
+<p><span style="color: #010100;">Corrected versions of some Delphi calendar functions</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> IsLeapYearCorrect(year: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">boolean</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> EncodeDateCorrect(year,month,day: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> DecodeDateCorrect(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> year,month,day: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> DecodeTimeCorrect(date: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> Hour,Min,Sec,mSec: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> FalsifyTDateTime(date:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #010100;">By definition the Delphi </span><span style="font-family: 'Courier New'; color: #010100;">TDateTime</span><span style="color: #010100;"> should be the same as a julian date, that means the number of days since a fixed date (which was changed to December 30th, 1899 since Delphi 2). However, all the internal functions connected with dates (at least all versions until Delphi 6) use a proleptic gregorian calendar, that means they project is gregorian calendar back to times where it was not in effect yet. To make it even worse the fractional part of the </span><span style="font-family: 'Courier New'; color: #010100;">TDateTime</span><span style="color: #010100;"> is handled totally wrong for negative dates (i.e. dates before 1899-12-30, and only since Delphi 2), for example -10.1 should be 21:36 on December 19th 1899, but Delphi makes it 2:24 on the 20th. </span></p>
+<p><span style="color: #010100;">So whenever a </span><span style="font-family: 'Courier New'; color: #010100;">IsLeapYear</span><span style="color: #010100;">, </span><span style="font-family: 'Courier New'; color: #010100;">EncodeDate</span><span style="color: #010100;">, </span><span style="font-family: 'Courier New'; color: #010100;">Decodedate</span><span style="color: #010100;"> or </span><span style="font-family: 'Courier New'; color: #010100;">Decodetime</span><span style="color: #010100;"> is needed use these corrected versions instead, unless you are sure dates before 1900 will never occur. For example to use the </span><span style="font-family: 'Courier New'; color: #010100;">FormatDateTime</span><span style="color: #010100;"> function there is also the </span><span style="font-family: 'Courier New'; color: #010100;">FalsifyTDateTime</span><span style="color: #010100;"> which modifies the value to get it handled correctly by Delphi.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Hint</span></p>
+<p><span style="color: #010100;">The switching date between julian and gregorian calendar is the one of the decree of pope Gregor, making October 4th the last day of the julian calendar, followed directly by the 15th. However, the calendar change was adopted at various later times throughout Europe, for example England changed 1752, and Russia in 1918, so these corrected functions might be equally wrong as the original Delphi functions for some historic dates depending on location. For more flexibility the direct <a href="gregorian_and_julian_calendar.htm" class="topiclink">calendar functions</a> can be used.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

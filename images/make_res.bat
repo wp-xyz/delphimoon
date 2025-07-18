@@ -1,0 +1,1 @@
+lazres ..\moonpng.res tmoon.png tmoon_150.png tmoon_200.png

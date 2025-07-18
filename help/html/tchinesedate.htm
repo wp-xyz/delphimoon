@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>TChineseDate</title>
+   <meta name="keywords" content="TChineseDate type" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />   
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF8; }
+   </style>
+   <object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+     <param name="alink name" value="rtoChineseDate">
+     <param name="alink name" value="TChineseDate">
+     <param name="alink name" value="$topicid_TChineseDate">
+   </object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+   <object id="hhctrl_29" type="application/x-oleobject" classid="clsid:adb880a6-d8ff-11cf-9377-00aa003b7a11"><param name="Command" value="ALink"><param name="Item1" value=""><param name="Item2" value="rtoChineseDate'"><param name="Item3" value="0"><param name="Item4" value="`'"><param name="Item5" value="`')"></object>
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><span style="font-size: 12pt; font-weight: bold; color: #010100;">TChineseDate type</span>
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     <a href="weeknumber.htm">Previous</a>&nbsp;
+     <a href="tchinesecycle.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Unit</span></p>
+<p><span style="color: #010100;">Moon</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">type</span><span style="font-family: 'Courier New'; color: #010100;"> TChineseDate = </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">record</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;"> &nbsp;cycle: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">integer</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;"> &nbsp;year: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">integer</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;"> &nbsp;epoch_years: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">integer</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;"> &nbsp;month: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">integer</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;"> &nbsp;leap: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">boolean</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;"> &nbsp;leapyear: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">boolean</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;"> &nbsp;day: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">integer</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;"> &nbsp;yearcycle: <a href="tchinesecycle.htm" class="topiclink">TChineseCycle</a>;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;"> &nbsp;daycycle: <a href="tchinesecycle.htm" class="topiclink">TChineseCycle</a>;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;"> &nbsp;monthcycle: <a href="tchinesecycle.htm" class="topiclink">TChineseCycle</a>;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;">  </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">end</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">Contains the fields necessary to enoode a chinese date.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 0px;">
+<TABLE cols=2 width=397>
+  <TR VALIGN="top">
+    <TD width=27%><B>Field</B></TD>
+    <TD width=73%><B>Meaning</B></TD>
+  </TR>
+  <TR VALIGN="top">
+    <TD width=27%>cycle</TD>
+    <TD width=73%>Counts the sexagenary year cycles since starting of the epoch at 2636 BC.</TD>
+  </TR>
+  <TR VALIGN="top">
+    <TD width=27%>year</TD>
+    <TD width=73%>The number of the year in the sexagenary cycle.</TD>
+  </TR>
+  <TR VALIGN="top">
+    <TD width=27%>epoch_years</TD>
+    <TD width=73%>Number of years since starting of the epoch - calculated as (cycle-1)*60+(year-1)</TD>
+  </TR>
+  <TR VALIGN="top">
+    <TD width=27%>month</TD>
+    <TD width=73%>The month number</TD>
+  </TR>
+  <TR VALIGN="top">
+    <TD width=27%>leap</TD>
+    <TD width=73%>Is the month a leap month</TD>
+  </TR>
+  <TR VALIGN="top">
+    <TD width=27%>leapyear</TD>
+    <TD width=73%>The current year contains a leap month</TD>
+  </TR>
+  <TR VALIGN="top">
+    <TD width=27%>day</TD>
+    <TD width=73%>The day number</TD>
+  </TR>
+  <TR VALIGN="top">
+    <TD width=27%>yearcycle</TD>
+    <TD width=73%>The astrological year numbering</TD>
+  </TR>
+  <TR VALIGN="top">
+    <TD width=27%>monthcycle</TD>
+    <TD width=73%>The astrological month numbering</TD>
+  </TR>
+  <TR VALIGN="top">
+    <TD width=27%>daycycle</TD>
+    <TD width=73%>The astrological day numbering</TD>
+  </TR>
+</TABLE>
+</div>
+<p><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

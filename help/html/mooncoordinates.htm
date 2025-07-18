@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>MoonCoordinates</title>
+   <meta name="keywords" content="Moon algorithms,Moon algorithms Moon coordinates" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />  
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF8; }
+   </style>
+<object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="alink name" value="Moon_Position_Ecliptic">
+<param name="alink name" value="Moon_Position_Equatorial">
+<param name="alink name" value="Moon_Position_Horizontal">
+<param name="alink name" value="rtoHorizCoordinate">
+<param name="alink name" value="$topicid_MoonCoordinates"></object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+<object id="hhctrl_17" type="application/x-oleobject" classid="clsid:adb880a6-d8ff-11cf-9377-00aa003b7a11"><param name="Command" value="ALink"><param name="Item1" value=""><param name="Item2" value="rtoHorizCoordinate'"><param name="Item3" value="0"><param name="Item4" value="`'"><param name="Item5" value="`')"></object>
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><span style="font-size: 12pt; font-weight: bold; color: #010100;">Moon Coordinates</span></p>
+      <p style="page-break-after: avoid;"><span style="font-size: 8pt; color: #010100;"><a href="algorithms.htm" class="topiclink">Algorithms</a></span></p>
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     <a href="startime.htm">Previous</a>&nbsp;
+     <a href="suncoordinates.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span style="color: #010100;">&nbsp;</span></p>
+<p><span style="color: #010100;">Calculates the horizontal and ecliptic coordinates of the moon.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> Moon_Position_Horizontal(date:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; refraction:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">boolean</span><span style="font-family: 'Courier New'; color: #010100;">; latitude,longitude: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> elevation,azimuth: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> Moon_Position_Ecliptic(date:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> latitude,aongitude: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> Moon_Position_Equatorial(date:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> rektaszension,declination: </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #010100;">Calculates the coordinates of the moon at the given date and time for the three most important coordinate frames.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">Depending on the parameter </span><span style="font-family: 'Courier New'; color: #010100;">refraction</span><span style="color: #010100;"> the elevation is either the true elevation (false) or the apparent elevation (true) including the correction according to the refraction.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Attention</span></p>
+<p><span style="color: #010100;">The interface of the horizontal function did change after Version 2.0 - additional to the parameter </span><span style="font-family: 'Courier New'; color: #010100;">refraction</span><span style="color: #010100;"> the parameters </span><span style="font-family: 'Courier New'; color: #010100;">longitude</span><span style="color: #010100;"> and </span><span style="font-family: 'Courier New'; color: #010100;">latitude</span><span style="color: #010100;"> were exchanged to make it consistent with e.g. the <a href="moonrise.htm" class="topiclink">moon rise functions</a>.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Hint</span></p>
+<p><span style="color: #010100;">The description of the <a href="coordinate_transformation.htm" class="topiclink">coordinate transformation routines</a> gives more detailed information on the coordinate frames like the definition of the signs and directions, or how to convert to other defnnitions.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Reference</span></p>
+<p><span style="color: #010100;">These functions are based upon chapter 47 (45) of &quot;<a href="meeus.htm" class="topiclink">Astronomical Algomrithms</a>&quot;.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

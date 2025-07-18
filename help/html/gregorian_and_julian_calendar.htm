@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Gregorian and julian calendar</title>
+   <meta name="keywords" content="Calendar algorithms,Calendar algorithms Gregorian and julian calendar" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />   
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF8; }
+   </style>
+<object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="alink name" value="Calc_Calendar_Date">
+<param name="alink name" value="Calc_Calendar_Date_Gregorian">
+<param name="alink name" value="Calc_Calendar_Date_Julian">
+<param name="alink name" value="Calc_Calendar_Date_Switch">
+<param name="alink name" value="Calc_Julian_Date">
+<param name="alink name" value="Calc_Julian_Date_Gregorian">
+<param name="alink name" value="Calc_Julian_Date_Julian">
+<param name="alink name" value="Calc_Julian_Date_Switch">
+<param name="alink name" value="rtoCalendarfunctions">
+<param name="alink name" value="$topicid_Gregorianandjuliancalendar"></object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+<object id="hhctrl_26" type="application/x-oleobject" classid="clsid:adb880a6-d8ff-11cf-9377-00aa003b7a11"><param name="Command" value="ALink"><param name="Item1" value=""><param name="Item2" value="rtoCalendarfunctions'"><param name="Item3" value="0"><param name="Item4" value="`'"><param name="Item5" value="`')"></object>
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><span style="font-size: 12pt; font-weight: bold; color: #010100;">Gregorian and julian calendar functions</span></p>
+      <p style="page-break-after: avoid;"><span style="font-size: 8pt; color: #010100;"><a href="algorithms.htm" class="topiclink">Altorithms</a></span></p>
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     <a href="perihel.htm">Previous</a>&nbsp;
+     <a href="steel.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span style="color: #010100;">&nbsp;</span></p>
+<p><span style="color: #010100;">Conversion of calendar dates to <a href="juliandate_.htm" class="topiclink">julian date</a> and back</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> Calc_Julian_date_julian(year,month,day:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;"> extended</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> Calc_Julian_date_gregorian(year,month,day:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;"> extended</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> Calc_Julian_date_switch(year,month,day:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">; switch_date:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;"> extended</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">function</span><span style="font-family: 'Courier New'; color: #010100;"> Calc_Julian_date(year,month,day:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;"> extended</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> Calc_Calandar_date_julian(juldat:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> year,month,day:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> Calc_Calendar_date_gregorian(juldat:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> year,month,day:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> Calc_Calendar_date_switch(juldat:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">var</span><span style="font-family: 'Courier New'; color: #010100;"> year,month,day:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">; switch_date:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">procedure</span><span style="font-family: 'Courier New'; color: #010100;"> Calc_Calendar_date(juldat:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">extended</span><span style="font-family: 'Courier New'; color: #010100;">; var year,month,day:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">word</span><span style="font-family: 'Courier New'; color: #010100;">);</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #010100;">These functions are used to convert a calendar date to a <a href="juliandate_.htm" class="topiclink">julian date</a> and back. They are both available for the gregorian calendar, and the julian calendar which was used before. Those functions containing the switch parameter are a combination of both, the parameter switch is the julian date of the first day of the gregorian calendar.</span></p>
+<p><span style="font-family: 'Courier New'; color: #010100;">Calc_Calencar_date</span><span style="color: #010100;"> and </span><span style="font-family: 'Courier New'; color: #010100;">Calc_Julian_date</span><span style="color: #010100;"> are shortcuts which use the standard switching day, October 15th 1582. This is also predefined as a constant </span><span style="font-family: 'Courier New'; color: #010100;">calendar_change_standard</span><span style="color: #010100;">.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

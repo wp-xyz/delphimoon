@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>DynamicTimeDifference</title>
+   <meta name="keywords" content="DynamicTimeDifference,TMoonPhase type" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />
+   
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF8; }
+   </style>
+<object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="alink name" value="DynamicTimeDifference">
+<param name="alink name" value="$topicid_DynamicTimeDifference"></object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><span style="font-size: 12pt; font-weight: bold; color: #010100;">Dynamic Time Difference</span></p>
+      <p style="page-break-after: avoid;"><span style="font-size: 8pt; color: #010100;"><a href="algorithms.htm" class="topiclink">Algorithms</a></span></p>
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     <a href="tmoon_mooncolor.htm">Previous</a>&nbsp;
+     <a href="distanceonearth.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span style="color: #010100;">&nbsp;</span></p>
+<p><span style="color: #010100;">Calculates the difference between <a href="utc.htm" class="topiclink">UTC</a> and dynamic time</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">funotion</span><span style="font-family: 'Courier New'; color: #010100;"> DynamicTimeDifference(date:</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;">TDateTime</span><span style="font-family: 'Courier New'; color: #010100;">):</span><span style="font-family: 'Courier New'; font-weight: bold; color: #010100;"> extended</span><span style="font-family: 'Courier New'; color: #010100;">;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #010100;">Calculates the difference between UTC and dynamic time in seconds. UTC is defined by the rotation of the earth which is changing mainly due to tidal effects. To make sure the UTC stays in sync with the actual time leap seconds are inserted occasionally. However, the astronomioal calculations need a continuous time frame, the dynamic time. This function returns the offset for any time (in 2001 it is 64 seconds) - since 1972 the number of leap seconds, from 1961 to 1972 the offset was calculated with a (changing) formula. Before 1961 the difference is interpolated from old astronomical observations like solar eclipses, and for future times an extrapolation is used. Due to the fact that the changes of the earth&#39;s rotation are unpredictable this extrapolation can turn out wrong as well, so it needs to be handled with care.</span></p>
+<p><span style="color: #010100;">What time frame the </span><span style="font-family: 'Courier New'; color: #010100;">TDateTime</span><span style="color: #010100;"> is using is not defined, mostly it will be used as UTC, but as it is a float internally it cannot handle leap seconds, thus it would be better to use it as dynamic time. So it depends on the actual usage if this functions needs to be called for the calculation of an astronomical time or not. Notice that this conversion isn&#39;t needed for the sun rise and set times - due to the definition of the UTC the effects of the time frame change and the slowing of the earth rotation cancel out.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Reference</span></p>
+<p><span style="color: #010100;">This function is based upon chapter 10 (9) of &quot;<a href="meeus.htm" class="topiclink">Astronomical Algorithms</a>&quot;.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=moon.chm
+Contents file=moon.hhc
+Default topic=html\contents.htm
+Display compile progress=No
+Index file=moon.hhk
+Language=0x407 Deutsch (Deutschland)
+
+
+[FILES]
+html\contents.htm
+html\qe6miu.htm
+html\tmoon_hierachy.htm
+html\tmoonphase.htm
+html\tmoon_date.htm
+html\tseason.htm
+html\teclipse.htm
+html\trotate.htm
+html\tmoonsize.htm
+html\tmoon.htm
+html\algorithms.htm
+html\seasons.htm
+html\easterdate.htm
+html\meeus.htm
+html\tmoon_rotation.htm
+html\tmoon_moonsize.htm
+html\tmoon_icon.htm
+html\juliandate.htm
+html\moondistance.htm
+html\sundistance.htm
+html\moondiameter.htm
+html\perigee.htm
+html\sundiameter.htm
+html\apogee.htm
+html\lunation.htm
+html\ageofthemoon.htm
+html\currentphase.htm
+html\nextphase.htm
+html\previousphase.htm
+html\startime.htm
+html\mooncoordinates.htm
+html\suncoordinates.htm
+html\moonrise.htm
+html\sunrise.htm
+html\eclipse.htm
+html\e_outofalgorithmrange.htm
+html\e_outofalgorithmrange_hierachy.htm
+html\e_noriseset.htm
+html\e_noriseset_hierachy.htm
+html\utc.htm
+html\juliandate_.htm
+html\lunation_.htm
+html\perigee_.htm
+html\apogee_.htm
+html\startime_.htm
+html\tmoonproperties.htm
+html\tmoon_showapollo11.htm
+html\transit.htm
+html\tmoon_moonstyle.htm
+html\corrected_calendar_functions.htm
+html\aphel.htm
+html\aphel_.htm
+html\perihel_.htm
+html\perihel.htm
+html\gregorian_and_julian_calendar.htm
+html\steel.htm
+html\pesachdate.htm
+html\jewishdate.htm
+html\chinesedate.htm
+html\reingold.htm
+html\weeknumber.htm
+html\tchinesedate.htm
+html\tchinesecycle.htm
+html\tchinesestem.htm
+html\tchinesezodiac.htm
+html\nearestphase.htm
+html\nextbluemoon.htm
+html\twilight.htm
+html\tmoonstyle.htm
+html\tzodiac.htm
+html\moonzodiac.htm
+html\sunzodiac.htm
+html\solarterms.htm
+html\tsolarterm.htm
+html\tmoon_transparent.htm
+html\tmoon_bitmap.htm
+html\tmoon_color.htm
+html\tmoon_mooncolor.htm
+html\dynamictimedifference.htm
+html\distanceonearth.htm
+html\moontest.htm
+html\nextmoonnode.htm
+html\equationoftime.htm
+html\tmoonname.htm
+html\moonname.htm
+html\coordinate_transformation.htm
+html\libration.htm
+html\bright_limb_angle.htm
+html\position_angle_of_axis.htm
+html\montenbruck.htm
+html\equinox_conversion.htm
+html\tmoon.rotationangle.htm
+html\tmoon.location.htm
+html\tmoon.moonstyle.htm
+html\moonphaseangle.htm
+html\tlocation.htm
+html\default.css
+
+[ALIAS]
+#include NewAliases.h
+#Include csAlias.h
+
+[MAP]
+#include NewMap.h
+
+[TEXT POPUPS]
+cshelp.h
+cshelp.txt
+popups.js
+
+[INFOTYPES]
+

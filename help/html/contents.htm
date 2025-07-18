@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Contents</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=9" />
+   
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFF8; }
+   </style>
+<object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+<param name="alink name" value="$topicid_Contents"></object>
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#D0D0FF">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p style="page-break-after: avoid;"><IMG SRC="../images/bm0.gif" ALT="" BORDER=0>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-size: 12pt; font-weight: bold; color: #010100;">Moon component</span></p>
+<p style="page-break-after: avoid;"><span style="font-size: 8pt; color: #010100;"><a href="tmoon.htm" class="topiclink">TMoon</a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<a href="algorithms.htm" class="topiclink">Algorithms</a>  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<a href="history.htm" class="topiclink">History</a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <a href="contents.htm">Top</a>&nbsp;
+     
+     <a href="tmoonproperties.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+
+<p class="p_Normal"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Unit</span></p>
+<p><span style="color: #010100;">Moon</span></p>
+
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Description</span></p>
+<p><span style="color: #010100;">The unit Moon.pas contains a collection of <a href="algorithms.htm" class="topiclink">astronomical algorithms</a> together with a <a href="tmoon.htm" class="topiclink">visual component</a> tmoon which can be used to easily show the moon pictore io various applications.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">But this all would have been impossible without the book &quot;<a href="meeus.htm" class="topiclink">Astronomical Algorithms</a>&quot; by Jean Meeus, where all the algorithms used in this component are listed originally. So if you want to get a deeper understanding in how the calculations work, what are the limits of it, want to find more algorithms, etc., this book is highly recommended.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">If you are interested in more information about the calendar, especially the history of the now commonly used gregorian calendar, I recommend the book <a href="steel.htm" class="topiclink">&quot;Marking Time&quot;</a> by Duncan Steel; or for a lot of calendrical algorithms the book <a href="steel.htm" class="topiclink">&quot;Calendrical Calculations&quot;</a> by Nachum Dershowitz and Edward M. Reingold.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">For updates and a listing of bugs (often with patches or work-arounds), a more complete bibliography, various internet resources, etc., check the <a href="http://www.hoerstemeier.com/moon.htm" target="_blank" class="weblink">moon webpage</a>. This software comes as freeware, you may use it any way you like. However there is no warranty whatsoever, I can only promise I did my best to avoid bugs. If you want to redistribute this component only do it completely with all the files in the archive. Finally if you like this component all I ask you to do is send me a nice postcard of your hometown - other presents are also welcome but a postcard is enough.</span></p>
+
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Component Usage</span></p>
+<p><span style="color: #010100;">There are two ways to install the components - either you use the ready-made package file (be sure to use the one fitting to your Delphi version), or you can install manually into your favourite package (in Delphi 1 and 2 there is only one component library). Select &quot;Install Component&quot; in the menu and then open the file </span><span style="font-family: 'Courier New'; color: #010100;">moon_reg.pas</span><span style="color: #010100;">. You well then see this component in the &quot;Custom&quot; tab of the component list, so you can easily drop it onto your application. The component itself is in the unit </span><span style="font-family: 'Courier New'; color: #010100;">mooncomp.pas</span><span style="color: #010100;">.</span></p>
+<p><span style="color: #010100;">Starting with Delphi 6/Kylix the new cross-platform visual library CLX is supported, the unit </span><span style="font-family: 'Courier New'; color: #010100;">qmoonreg.pas</span><span style="color: #010100;"> makes the component available for this library as well.</span></p>
+
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Algorithm Usage</span></p>
+<p><span style="color: #010100;">There is a big seiection of astronomical algorithms included in the unit </span><span style="font-family: 'Courier New'; color: #010100;">moon.pas</span><span style="color: #010100;">, both for the functions originally included in the Moontool, as well as plenty of additional ones very useful for both astronomical as well as calendarical applications. These can be used independent from the component.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">There are two compiler switches which can be used to modify the internal working of the algorithms. The first one is </span><span style="font-family: 'Courier New'; color: #010100;">nomath</span><span style="color: #010100;">, which is used to optionally use the unit </span><span style="font-family: 'Courier New'; color: #010100;">math</span><span style="color: #010100;"> or not. This unit is not included in every version of Delphi, so the default setting is to use my own implementation of the needed math algorithms. If you have the unit </span><span style="font-family: 'Courier New'; color: #010100;">math</span><span style="color: #010100;"> and wish to use it instead, you need to remove the following line from the header of the unit </span><span style="font-family: 'Courier New'; color: #010100;">ah_math</span><span style="color: #010100;">:</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="font-family: 'Courier New'; color: #010100;">(*$define nomath *)</span></p>
+<p style="text-indent: -1.1667in; margin: 0px 0px 0px 1.1771in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">The second one is the switch called </span><span style="font-family: 'Courier New'; color: #010100;">meeus</span><span style="color: #010100;"> used for the calculation of the sun position by the VSOP planetary theory as well as the ELP moon theory. Meeus used a truncated version of it by ignoring those terms only needed for higher accuracy, but for most cases the limited accuracy is enough. In case you want to use the full VSOP instead you can switch off the compiter switch </span><span style="font-family: 'Courier New'; color: #010100;">meeus</span><span style="color: #010100;"> in the </span><span style="font-family: 'Courier New'; color: #010100;">vsop</span><span style="color: #010100;"> unit. Note that this will increase the size of your executable quite a bit, it will increase the calculation times sometimes noticeably, and it&#39;s not possible for Delphi 1 due to the limited site of the data segment.</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #010100;">As the full terms of the ELP moon theory would increase the size of this package too much they are only available for download on my homepage, together with the VSOP planetary terms for the other planets both in the Meeus and the full theory.</span></p>
+
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #010100;">Thanks</span></p>
+<p><span style="color: #010100;">A great number of people contributed to this component by reporting bugs, suggesting enhancements or even sending code I just needed to include. So instead of listing those names I can still remember and forgetting many others I just thank everybody who wrote me, and hope you will apologize me if I didn&#39;t answered your email...</span></p>
+
+</td></tr></table>
+
+</body>
+</html>
