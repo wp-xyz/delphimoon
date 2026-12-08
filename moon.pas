@@ -2816,6 +2816,7 @@ begin
 var
   v: TParabelInfo;
   i: integer;
+  found: boolean;
 begin
   case kind of
     _rise, _set: begin
@@ -2835,22 +2836,25 @@ begin
 
 {   basedatetime:=int(date); }
   basedatetime:=date;
-  pos3:=calc(basedatetime-1/24);
+  found:=false;
+  pos3:=calc(basedatetime);
   for i:=0 to 12-1 do begin
     pos1:=pos3;
-    pos2:=calc(basedatetime+i/12);
-    pos3:=calc(basedatetime+i/12+1/24);
+    pos2:=calc(basedatetime+(2*i+1)/24);
+    pos3:=calc(basedatetime+(2*i+2)/24);
     v:=QuadInterpol(pos1,pos2,pos3);
     case kind of
       _rise,_rise_civil,_rise_nautical,_rise_astro:
-        if FindRise(v,i*2,result) then  BREAK;
+        found:=FindRise(v,2*i+1,result);
       _set,_set_civil,_set_nautical,_set_astro:
-        if FindSet(v,i*2,result) then  BREAK;
+        found:=FindSet(v,2*i+1,result);
       _transit:
-        if FindTransit(v,i*2,result) then  BREAK;
-      else      result:=0;    (* this can't happen *)
+        found:=FindTransit(v,2*i+1,result);
       end;
+    if found then  BREAK;
     end;
+  if not found then
+    raise E_NoRiseSet.Create('No rises or sets calculable');
   end;
 (*@\\\0000001501*)
 (*$endif *)
