@@ -351,12 +351,12 @@ begin
     year:=year-1;
     end;
   case month of
-    3,5,7,8,10,12,13: if (day<1) or (day>31) then EConvertError.Create('Invalid day');
-    4,6,9,11:         if (day<1) or (day>30) then EConvertError.Create('Invalid day');
+    3,5,7,8,10,12,13: if (day<1) or (day>31) then raise EConvertError.Create('Invalid day');
+    4,6,9,11:         if (day<1) or (day>30) then raise EConvertError.Create('Invalid day');
     14: case day of
           1..28: ;
-          29: if (year+1) mod 4<>0 then EConvertError.Create('Invalid day');
-          else EConvertError.Create('Invalid day');
+          29: if (year+1) mod 4<>0 then raise EConvertError.Create('Invalid day');
+          else raise EConvertError.Create('Invalid day');
           end;
      else raise EConvertError.Create('Invalid month');
      end;
@@ -376,13 +376,13 @@ begin
     end;
   a:=year div 100;
   case month of
-    3,5,7,8,10,12,13: if (day<1) or (day>31) then EConvertError.Create('Invalid day');
-    4,6,9,11:         if (day<1) or (day>30) then EConvertError.Create('Invalid day');
+    3,5,7,8,10,12,13: if (day<1) or (day>31) then raise EConvertError.Create('Invalid day');
+    4,6,9,11:         if (day<1) or (day>30) then raise EConvertError.Create('Invalid day');
     14: case day of
           1..28: ;
-          29: if (((year mod 4)<>0) or ((year mod 100)=0)) and
-                 ((year mod 400)<>0) then EConvertError.Create('Invalid day');
-          else EConvertError.Create('Invalid day');
+          29: if (((year+1) mod 4<>0) or ((year+1) mod 100=0)) and
+                 ((year+1) mod 400<>0) then raise EConvertError.Create('Invalid day');
+          else raise EConvertError.Create('Invalid day');
           end;
      else raise EConvertError.Create('Invalid month');
      end;
@@ -3014,8 +3014,10 @@ begin
     (*@\\\0000000303*)
     (*@/// else *)
     else begin
-      if (1.0128 - u - abs(gamma)) / 0.5450 > 0 then
+      if (1.0128 - u - abs(gamma)) / 0.5450 >= 1 then
         result:=total
+      else if (1.0128 - u - abs(gamma)) / 0.5450 > 0 then
+        result:=partial
       else if (1.5573 + u - abs(gamma)) / 0.5450 > 0 then
         result:=halfshadow
       else
